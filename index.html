@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maaf & Sayang untuk Nita ❤️</title>
+  <meta name="description" content="Halaman maaf dan ucapan sayang untuk Nita.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#ffd6e7;
+      --hotpink:#ff4d88;
+      --red:#ff2d55;
+      --bg:#fff6fa;
+      --text:#a4164a;
+      --card:#ffffff;
+      --shadow: 0 14px 40px rgba(255,77,136,.22);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Poppins",system-ui,Segoe UI,Arial,Helvetica,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1000px 600px at 90% -10%, #ffe9f2 0%, transparent 60%),
+        radial-gradient(900px 600px at -20% 110%, #ffe9f2 0%, transparent 60%),
+        var(--bg);
+      overflow-x:hidden;
+    }
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(8px);
+      background:rgba(255,246,250,.75);
+      border-bottom:1px solid rgba(255,77,136,.15);
+    }
+    .container{width:min(980px,92vw); margin:0 auto; padding:14px 0}
+    .brand{
+      display:flex; align-items:center; gap:10px; font-weight:800; color:var(--hotpink)
+    }
+    .brand .dot{width:10px;height:10px;border-radius:50%;background:var(--hotpink);box-shadow:0 0 0 6px rgba(255,77,136,.15)}
+
+    /* Hero */
+    main{display:grid; place-items:center; padding:24px 0 40px}
+    .card{
+      width:min(960px,92vw);
+      background:var(--card);
+      border-radius:28px;
+      padding:26px;
+      box-shadow:var(--shadow);
+      display:grid; gap:18px;
+    }
+    .hero{
+      display:grid; place-items:center; text-align:center; gap:10px;
+      padding:16px 12px 10px; border-radius:22px;
+      background:
+        radial-gradient(700px 220px at 50% -10%, #ffe9f2 0%, transparent 60%),
+        linear-gradient(180deg, #fff, #fff);
+      position:relative; overflow:hidden;
+    }
+    .pulse{
+      width:110px;height:110px;border-radius:50%;
+      display:grid;place-items:center;font-size:56px;line-height:1;
+      background:linear-gradient(180deg,#fff,#ffe3ef);
+      border:2px solid var(--pink);
+      box-shadow:0 16px 40px rgba(255,45,85,.25), inset 0 0 22px rgba(255,77,136,.12);
+      animation: thump 1.25s ease-in-out infinite;
+      cursor:pointer; user-select:none;
+    }
+    @keyframes thump{
+      0%,100%{ transform:scale(1) }
+      14%{ transform:scale(1.09) }
+      28%{ transform:scale(0.98) }
+      42%{ transform:scale(1.06) }
+      70%{ transform:scale(1) }
+    }
+    h1{
+      margin:8px 0 2px;
+      font-family:"Great Vibes",cursive;
+      font-size: clamp(2rem, 1.4rem + 3vw, 3.2rem);
+      color:var(--hotpink);
+      text-shadow:0 10px 24px rgba(255,77,136,.25);
+    }
+    .lead{
+      margin:0 auto;
+      max-width:70ch;
+      color:#8f264a;
+      line-height:1.7;
+      font-size:clamp(1rem,.95rem + .4vw,1.1rem);
+    }
+
+    /* Apology box */
+    .apology{
+      display:grid; gap:12px;
+      background:linear-gradient(180deg,#fff,#fff8fb);
+      border:1px solid var(--pink);
+      border-radius:18px;
+      padding:16px;
+      box-shadow:0 10px 24px rgba(255,77,136,.12);
+    }
+    .apology h2{
+      margin:0;
+      font-size:1.15rem;
+      color:var(--red);
+    }
+    .apology p{margin:0; color:#8f264a}
+
+    /* Buttons */
+    .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+    .btn{
+      border:none;
+      border-radius:999px;
+      padding:12px 18px;
+      font-weight:700;
+      cursor:pointer;
+      box-shadow:0 10px 24px rgba(255,45,85,.3);
+      background:linear-gradient(180deg, var(--hotpink), var(--red));
+      color:#fff;
+      transition: transform .12s ease;
+    }
+    .btn:active{ transform: translateY(1px) scale(.99) }
+
+    /* Quotes grid */
+    .grid{display:grid; gap:14px; grid-template-columns:repeat(3,1fr)}
+    .bubble{
+      padding:16px; min-height:110px;
+      border-radius:18px; border:1px solid var(--pink);
+      background:linear-gradient(180deg,#fff,#fff8fb);
+      box-shadow:0 8px 20px rgba(255,77,136,.12);
+    }
+    .bubble strong{color:var(--hotpink)}
+
+    /* Footer */
+    footer{ text-align:center; padding:18px 0 30px; color:#b2305c; font-size:.95rem }
+
+    /* Floating petals */
+    .petals{ position:fixed; left:50%; bottom:-8vh; translate:-50% 0; pointer-events:none; z-index:0 }
+
+    @media (max-width:860px){
+      .grid{grid-template-columns:1fr}
+      .pulse{width:96px;height:96px;font-size:48px}
+    }
+
+    /* Tiny typing caret */
+    .type{
+      border-right:3px solid var(--hotpink);
+      white-space:nowrap; overflow:hidden;
+      animation: caret 1s steps(1) infinite;
+    }
+    @keyframes caret{50%{border-color:transparent}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand"><span class="dot"></span><span><b>Untuk Nita</b> — maaf & sayang</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" aria-live="polite">
+      <div class="hero">
+        <div class="pulse" id="bigHeart" title="Klik aku ya">💗</div>
+        <h1 class="type" id="typedText">Maaf, Nita…</h1>
+        <p class="lead">
+          Dari hati yang sungguh-sungguh, aku ingin berkata pelan-pelan: maaf karena tidak mencarinya, maaf karena sempat diam, dan maaf bila membuatmu menunggu.
+          Aku sayang sekali sama kamu—lebih dari kata yang bisa menjelaskan.
+        </p>
+      </div>
+
+      <div class="apology">
+        <h2>Kalimat Maaf</h2>
+        <p>
+          Maaf, Nita. Bukan karena aku tak peduli, tapi kadang aku tak pandai menunjukkan rindu.
+          Mulai hari ini, izinkan aku belajar jadi pengingat hangatmu: yang lebih peka, lebih hadir, dan lebih konsisten mencarimu.
+        </p>
+      </div>
+
+      <div class="grid">
+        <div class="bubble">
+          <strong>Untuk Hatimu:</strong><br>
+          Aku ingin jadi tempatmu pulang, juga alasanmu tersenyum di hari paling lelah.
+        </div>
+        <div class="bubble">
+          <strong>Untuk Kita:</strong><br>
+          Kita bukan tentang siapa yang sempurna, tapi siapa yang mau saling memperbaiki, tiap hari.
+        </div>
+        <div class="bubble">
+          <strong>Untuk Esok:</strong><br>
+          Aku memilihmu lagi—pagi ini, esok, dan hari-hari setelahnya. Tak ada ragu.
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="bubble">
+          <strong>Sayangku Nita,</strong> maaf kalau telat mengetuk. Aku tetap di sini, memegang pintu baik-baik.
+        </div>
+        <div class="bubble">
+          <strong>Jika kau bersedia,</strong> ayo kita mulai ulang dengan pelukan yang sama hangatnya seperti pertama kali kita percaya.
+        </div>
+        <div class="bubble">
+          <strong>Dan bila kau ingin bukti,</strong> izinkan waktuku membuktikan: mencarimu akan jadi kebiasaan indahku.
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="forgiveBtn">Maafkan aku ya, Nita 💞</button>
+        <button class="btn" id="promiseBtn" style="background:linear-gradient(180deg,#ff82ac,#ff4d88)">Janji: aku akan lebih sering mencarimu</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Dibuat khusus untuk Nita, dengan hati yang terus belajar mencinta. © <span id="year"></span>
+  </footer>
+
+  <!-- Floating petals canvas -->
+  <canvas class="petals" id="petalsCanvas" width="900" height="420" aria-hidden="true"></canvas>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Typing effect
+    (function(){
+      const el = document.getElementById('typedText');
+      const text = "Maaf, Nita… Aku sayang kamu.";
+      let i = 0;
+      function type(){
+        el.textContent = text.slice(0, i++);
+        if(i <= text.length){ requestAnimationFrame(()=>setTimeout(type, 40)); }
+      }
+      setTimeout(type, 600);
+    })();
+
+    // Heart confetti
+    function popHearts(x, y, count=20){
+      for(let i=0;i<count;i++){
+        const s = document.createElement('div');
+        s.textContent = '❤';
+        s.style.position='fixed';
+        s.style.left = x+'px';
+        s.style.top = y+'px';
+        s.style.transform='translate(-50%,-50%)';
+        s.style.fontSize=(10+Math.random()*22)+'px';
+        s.style.pointerEvents='none';
+        s.style.zIndex=9999;
+        s.style.filter='drop-shadow(0 6px 10px rgba(255,45,85,.35))';
+        document.body.appendChild(s);
+
+        const dx = (Math.random()*2-1)*130;
+        const dy = - (50+Math.random()*150);
+        const rot = (Math.random()*2-1)*200;
+
+        s.animate([
+          { transform: `translate(-50%,-50%) translate(0px,0px) rotate(0deg)`, opacity:1 },
+          { transform: `translate(-50%,-50%) translate(${dx}px,${dy}px) rotate(${rot}deg)`, opacity:0 }
+        ], { duration: 900+Math.random()*700, easing:'cubic-bezier(.2,.8,.2,1)', fill:'forwards' });
+
+        setTimeout(()=> s.remove(), 1700);
+      }
+    }
+
+    // Buttons & big heart
+    document.getElementById('bigHeart').addEventListener('click', (e)=>{
+      popHearts(e.clientX, e.clientY, 24);
+    });
+    document.getElementById('forgiveBtn').addEventListener('click', (e)=>{
+      popHearts(e.clientX, e.clientY, 28);
+      pulseMessage("Terima kasih sudah memaafkan. Aku sayang kamu, Nita 💗");
+    });
+    document.getElementById('promiseBtn').addEventListener('click', (e)=>{
+      popHearts(e.clientX, e.clientY, 22);
+      pulseMessage("Janji disimpan. Mulai sekarang aku akan lebih sering mencarimu 🤍");
+    });
+
+    function pulseMessage(msg){
+      const box = document.createElement('div');
+      box.textContent = msg;
+      box.style.position='fixed';
+      box.style.left='50%';
+      box.style.top='12%';
+      box.style.transform='translate(-50%,-50%)';
+      box.style.background='#fff';
+      box.style.padding='12px 16px';
+      box.style.border='1px solid #ffd6e7';
+      box.style.borderRadius='999px';
+      box.style.boxShadow='0 14px 36px rgba(255,77,136,.22)';
+      box.style.color='#a4164a';
+      box.style.fontWeight='700';
+      box.style.zIndex=9999;
+      document.body.appendChild(box);
+
+      box.animate([
+        { transform:'translate(-50%,-50%) scale(.9)', opacity:0 },
+        { transform:'translate(-50%,-50%) scale(1)', opacity:1 },
+        { transform:'translate(-50%,-50%) scale(1)', opacity:1, offset:.8 },
+        { transform:'translate(-50%,-50%) scale(.96)', opacity:0 }
+      ], { duration: 2200, easing:'cubic-bezier(.2,.8,.2,1)', fill:'forwards' });
+
+      setTimeout(()=> box.remove(), 2300);
+    }
+
+    // Floating petals canvas
+    (function(){
+      const c = document.getElementById('petalsCanvas');
+      const ctx = c.getContext('2d');
+      let W = c.width = Math.min(1100, window.innerWidth*0.95);
+      let H = c.height = 420;
+
+      const petals = [];
+      const MAX = 26;
+
+      function makePetal(){
+        return {
+          x: Math.random()*W,
+          y: H + Math.random()*80,
+          s: 8 + Math.random()*14,
+          vy: 0.6 + Math.random()*1.2,
+          vx: (Math.random()*2-1) * 0.5,
+          a: 0.35 + Math.random()*0.45,
+          r: Math.random()*Math.PI*2,
+          vr: (Math.random()*2-1)*0.02
+        };
+      }
+      for(let i=0;i<MAX;i++) petals.push(makePetal());
+
+      function heartPath(ctx){
+        ctx.beginPath();
+        ctx.moveTo(0, -5);
+        ctx.bezierCurveTo(-6,-12, -14,-2, 0, 8);
+        ctx.bezierCurveTo(14,-2, 6,-12, 0, -5);
+      }
+
+      function draw(){
+        ctx.clearRect(0,0,W,H);
+        petals.forEach(p=>{
+          p.y -= p.vy;
+          p.x += p.vx;
+          p.r += p.vr;
+          if(p.y < -12) Object.assign(p, makePetal(), { y: H+10 });
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.r);
+          ctx.scale(p.s/12, p.s/12);
+          ctx.globalAlpha = p.a;
+          ctx.fillStyle = '#ff6a9d';
+          heartPath(ctx); ctx.fill();
+          ctx.restore();
+        });
+        requestAnimationFrame(draw);
+      }
+      draw();
+
+      window.addEventListener('resize', ()=>{
+        W = c.width = Math.min(1100, window.innerWidth*0.95);
+      });
+    })();
+  </script>
+</body>
+</html>
